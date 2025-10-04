@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Softy_Line | متجر دمى وكروشيه</title>
+  <meta name="description" content="متجر Softy_Line لدمى الكروشيه المصنوعة يدويًا. اطلب الآن عبر واتساب." />
+  <meta property="og:title" content="Softy_Line | متجر دمى وكروشيه" />
+  <meta property="og:description" content="دمى كروشيه جميلة مصنوعة بحب. اطلب الآن بسهولة عبر واتساب." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1589998059171-988d887df646?q=80&w=1200&auto=format&fit=crop" />
+  <meta name="theme-color" content="#66899D" />
+  <style>
+    :root{
+      --c1:#66899D; /* primary */
+      --c2:#F6F7F8; /* background */
+      --c3:#364650; /* text */
+      --maxw:1100px;
+      --radius:14px;
+      --gap:16px;
+      --shadow:0 6px 20px rgba(0,0,0,.08);
+    }
+    html,body{height:100%;margin:0;font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Kufi Arabic", sans-serif;background:var(--c2);color:var(--c3)}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .wrap{max-width:var(--maxw);margin:auto;padding:24px}
+    /* Header */
+    header{position:sticky;top:0;background:rgba(246,247,248,.9);backdrop-filter: blur(8px);border-bottom:1px solid #e6eaed;z-index:20}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(180deg,var(--c1),var(--c3));display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow)}
+    .logo span{font-weight:800;color:#fff}
+    .brand h1{font-size:20px;margin:0}
+    .menu{display:flex;gap:14px;align-items:center}
+    .menu a{padding:10px 12px;border-radius:12px}
+    .menu a:hover{background:#eef2f5}
+    .cta{background:var(--c1);color:#fff;padding:10px 14px;border-radius:14px;font-weight:700;box-shadow:var(--shadow)}
+    .cta:hover{filter:brightness(.95)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center;padding:30px 20px}
+    .hero .card{background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:24px}
+    .hero h2{font-size:34px;margin:0 0 10px}
+    .hero p{margin:0 0 20px;line-height:1.8}
+    .badges{display:flex;gap:10px;flex-wrap:wrap}
+    .badge{background:#eef2f5;padding:8px 12px;border-radius:999px;font-size:12px;border:1px solid #e3e8ec}
+
+    .hero-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+
+    /* Section titles */
+    .section{padding:12px 20px 0}
+    .section h3{font-size:24px;margin:24px 0 16px}
+
+    /* Products */
+    .grid{display:grid;grid-template-columns: repeat(3, 1fr);gap:16px}
+    .card{background:#fff;border:1px solid #ebeff3;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+    .card .img{aspect-ratio:1/1.05;background:#f2f5f7}
+    .card .body{padding:14px 14px 0;display:flex;flex-direction:column;gap:8px}
+    .title{font-weight:800}
+    .price{font-weight:800;color:var(--c1)}
+    .muted{color:#6c7a85;font-size:14px}
+    .actions{display:flex;gap:10px;padding:14px}
+    .btn{flex:1;text-align:center;padding:10px 12px;border-radius:12px;border:1px solid #e3e8ec;background:#fff}
+    .btn.primary{background:var(--c1);color:#fff;border-color:transparent}
+
+    /* About */
+    .about{background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:20px;border:1px solid #ebeff3}
+
+    /* Footer */
+    footer{margin-top:40px;border-top:1px solid #e6eaed}
+    .foot{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:18px 0}
+    .social{display:flex;gap:10px}
+    .social a{padding:8px 10px;border-radius:10px;background:#eef2f5;border:1px solid #e3e8ec}
+
+    /* Responsive */
+    @media (max-width: 960px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns: repeat(2, 1fr)}
+    }
+    @media (max-width: 640px){
+      .menu{display:none}
+      .grid{grid-template-columns: 1fr}
+      .hero h2{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="logo"><span>SL</span></div>
+        <h1>Softy_Line</h1>
+      </div>
+      <nav class="menu">
+        <a href="#home">الرئيسية</a>
+        <a href="#products">المنتجات</a>
+        <a href="#about">عن المتجر</a>
+        <a class="cta" href="#products">اطلب الآن</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="wrap">
+    <section class="hero">
+      <div class="card">
+        <h2>دمى كروشيه مصنوعة بحب 🧶</h2>
+        <p>متجر <strong>Softy_Line</strong> يقدم دمى وإكسسوارات كروشيه فريدة ومخصصة حسب طلبك. اختاري المقاس والألوان والتفاصيل… والباقي علينا.</p>
+        <div class="badges">
+          <span class="badge">يدوي الصنع</span>
+          <span class="badge">تفصيل حسب الطلب</span>
+          <span class="badge">توصيل محلي</span>
+          <span class="badge">دفع عند الاستلام (اختياري)</span>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1589998059171-988d887df646?q=80&w=1200&auto=format&fit=crop" alt="دمى كروشيه" />
+      </div>
+    </section>
+
+    <section id="products" class="section">
+      <h3>المنتجات</h3>
+      <div id="productsGrid" class="grid"></div>
+    </section>
+
+    <section id="about" class="section">
+      <h3>عن المتجر</h3>
+      <div class="about">
+        <p>
+          Softy_Line هو مشروع شغف لعمل دمى وإكسسوارات كروشيه بجودة عالية وتفاصيل دقيقة. نهتم بكل قطعة كأنها الوحيدة، ونوفر إمكانية تخصيص الألوان والمقاسات وإضافة الاسم.
+        </p>
+        <p>
+          لطلبات التعاون أو الطلبات الكبيرة للفعاليات، تواصلي معنا مباشرة عبر واتساب أو البريد الإلكتروني.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="foot">
+      <small>© <span id="year"></span> Softy_Line. جميع الحقوق محفوظة.</small>
+      <div class="social">
+        <a id="waLink" href="#" aria-label="WhatsApp">واتساب</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">إنستغرام</a>
+        <a href="mailto:hello@softyline.shop">hello@softyline.shop</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ======== إعدادات قابلة للتعديل بسهولة ========
+    const STORE = {
+      name: 'Softy_Line',
+      currency: 'AED',
+      whatsapp: '9715XXXXXXXX', // ← ضعي رقمك بصيغة دولية بدون + (مثال: 97150xxxxxxx)
+      instagram: 'https://www.instagram.com/softy_line?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==',
+      email: 'Fmh_alhammadi@hotmil.com'
+    };
+
+    const PRODUCTS = [
+      {
+        id: 'ASL-001',
+        title: 'عسولة الكلاسيكية',
+        desc: 'دمية كروشيه يدوية بارتفاع ~28 سم، مع إمكانية اختيار اللون.',
+        price: 149,
+        checkout: 'https://buy.stripe.com/test_1234567890abcdef', // ← استبدليه برابط الدفع من Stripe Payment Links
+        img: 'https://images.unsplash.com/photo-1617038260897-5b6a690f24d6?q=80&w=1200&auto=format&fit=crop'
+      },
+      {
+        id: 'ASL-002',
+        title: 'عسولة المواليد',
+        desc: 'دمية ناعمة مثالية للهدايا، خيار إضافة اسم مطرز.',
+        price: 169,
+        checkout: 'https://buy.stripe.com/test_abcdef1234567890',
+        img: 'https://images.unsplash.com/photo-1575651660160-cb9c42f61a9f?q=80&w=1200&auto=format&fit=crop'
+      },
+      {
+        id: 'ASL-003',
+        title: 'طقم ميني عسولة',
+        desc: 'طقم مكون من 3 دُمى صغيرة، ألوان من اختيارك.',
+        price: 199,
+        checkout: 'https://buy.stripe.com/test_zxcvbnm0987654321',
+        img: 'https://images.unsplash.com/photo-1568152950566-c1bf43f4ab28?q=80&w=1200&auto=format&fit=crop'
+      }
+    ];
+
+    // ======== وظائف مساعدة ========
+    const fmt = (n) => new Intl.NumberFormat('ar-AE', { style: 'currency', currency: STORE.currency }).format(n);
+
+    function buildWhatsAppLink(product){
+      const base = `https://wa.me/${STORE.whatsapp}`;
+      const msg = `مرحبا Softy_Line%0Aأرغب بطلب المنتج:%20${encodeURIComponent(product.title)}%0Aرمز المنتج:%20${encodeURIComponent(product.id)}%0Aالسعر:%20${product.price}%20${STORE.currency}%0Aالكمية:%201`;
+      return `${base}?text=${msg}`;
+    }
+
+    function renderProducts(){
+      const grid = document.getElementById('productsGrid');
+      grid.innerHTML = PRODUCTS.map(p => `
+        <article class="card">
+          <div class="img"><img src="${p.img}" alt="${p.title}" loading="lazy"></div>
+          <div class="body">
+            <div class="title">${p.title}</div>
+            <div class="muted">${p.desc}</div>
+            <div class="price">${fmt(p.price)}</div>
+          </div>
+          <div class="actions">
+            <a class="btn" href="#" onclick="navigator.clipboard.writeText('${p.id}');alert('تم نسخ رمز المنتج: ${p.id}');return false">نسخ الرمز</a>
+            <a class="btn" href="${buildWhatsAppLink(p)}" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+            <a class="btn primary" href="${p.checkout}" target="_blank" rel="noopener">ادفع الآن (بطاقة/Apple&nbsp;Pay)</a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function initLinks(){
+      document.getElementById('year').textContent = new Date().getFullYear();
+      const wa = document.getElementById('waLink');
+      wa.href = `https://wa.me/${STORE.whatsapp}`;
+      wa.target = '_blank';
+      wa.rel = 'noopener';
+    }
+
+    renderProducts();
+    initLinks();
+  </script>
+</body>
+</html>
+checkout: 'https://buy.stripe.com/live_XXXXXXXX'
